@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#2F80ED</color>
+    <string name="app_name">SpritFinder</string>
+    <string name="notification_channel_description">Benachrichtigung, wenn der Preis deiner Favoriten-Tankstelle sinkt</string>
+    <string name="notification_channel_name">Preis-Alarm</string>
+    <string name="notification_text">%1$s: Diesel jetzt %2$.2f € (vorher %3$.2f €)</string>
+    <string name="notification_title">Preis gesunken!</string>
+    <style name="Theme.SpritFinder" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
